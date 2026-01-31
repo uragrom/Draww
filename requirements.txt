@@ -1,0 +1,4 @@
+PyQt5>=5.15.0
+pywin32>=306
+opencv-python>=4.8.0
+numpy>=1.24.0
